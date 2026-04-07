@@ -7,15 +7,36 @@
 </head>
 <body>
     <script>
-function mostra (frase) {
-    var soma = ("A + B" = (A + B) + "<br>")
-}
-
-
+        function mostra(frase) {
+            document.write("<br>")
+            document.write(frase)
+        }     
         var A = parseInt(prompt("Qual o seu primeiro numero ?"))
         var B = parseInt(prompt("Qual seu segundo numero ?"))
         var C = parseInt(prompt("Qual seu terceiro numero ?"))
         var D = parseInt(prompt("Qual seu qaurto numero ?")) 
+        
+    mostra("Valor da soma: A + B")
+    mostra(("A + B"))
+    mostra("A * B = " + (A * B))
+    mostra("Valor da soma: A + C")
+    mostra((A + B))
+    mostra("A * C = " + (A * C))
+    mostra("Valor da soma: A + D")
+    mostra((A + D))
+    mostra("A * D= " + A * D)
+    mostra("Vallor da soma: B + C")
+    mostra((B + C))
+    mostra("B * C = " + B * C)
+    mostra("Valor da soma: B + D")
+    mostra((B + D))
+    mostra("B * D = " + B * D)
+    mostra("Valor da soma: C + D")
+    mostra((C + D))
+    mostra("C * D = " + C * D)
+    
+
+
     </script>
     
 </body>
